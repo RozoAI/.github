@@ -26,6 +26,6 @@ Arbitrum • Base • Celo • Ethereum • Polygon PoS • Solana • Stellar
 **Developers**: Easy SDK integration, gasless transactions, cross-chain abstraction
 
 ## Partnerships
-**Circle Alliance Partner** | Supported by **Stellar**, **Draper**, **Base**
+Supported by **Stellar**, **Draper**, **Base** | **Circle Alliance**
 
 *Contact: hi@rozo.ai | Last Updated: October 2025*
