@@ -13,7 +13,7 @@
 
 ## Products & Services
 
-### 1. ROZO POS (Point of Sale)
+### 1. [ROZO POS (Point of Sale)](https://github.com/RozoAI/rozo-app)
 A comprehensive point-of-sale system enabling merchants to accept digital dollars via one-tap payments.
 
 **Key Features:**
@@ -23,7 +23,7 @@ A comprehensive point-of-sale system enabling merchants to accept digital dollar
 - Zero gas fees
 - One-tap stablecoin payments
 
-### 2. ROZO Intent Pay SDK
+### 2. [ROZO Intent Pay SDK](https://github.com/RozoAI/intent-pay)
 A developer-friendly SDK designed for gasless USDC payments, making it easy to integrate cryptocurrency payments into any application.
 
 **Developer Benefits:**
@@ -32,7 +32,7 @@ A developer-friendly SDK designed for gasless USDC payments, making it easy to i
 - Cross-chain compatibility
 - Intent-based payment routing
 
-### 3. ROZO Rewards
+### 3. [ROZO Rewards](https://rewards.rozo.ai/ai-services)
 A platform helping crypto holders discover and connect with merchants accepting cryptocurrency payments.
 
 **Features:**
