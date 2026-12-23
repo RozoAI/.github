@@ -13,7 +13,7 @@ We connect stablecoins across chains, enabling intent-based payments between con
 
 [ROZO Intent Pay SDK](https://github.com/RozoAI/intent-pay) : Developer SDK for gasless USDC payments with simple integration and cross-chain compatibility.
 
-[ROZO Rewards](https://rewards.rozo.ai/ai-services) : Platform connecting crypto holders with merchants accepting cryptocurrency, featuring merchant directory and rewards program.
+[ROZO Rewards](https://rozo.ai/aiservices) : Platform connecting crypto holders with merchants accepting cryptocurrency, featuring merchant directory and rewards program.
 
 ### Features
 For Developers: Easy SDK integration, gasless transactions, cross-chain abstraction
